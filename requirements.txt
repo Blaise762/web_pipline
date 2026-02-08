@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+openpyxl
+python-multipart
+mysql-connector-python
+streamlit
+python-dotenv
+plotly
